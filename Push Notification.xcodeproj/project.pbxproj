@@ -1,0 +1,593 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C01231C82C7F250200F10FA6 /* Push_NotificationApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C01231C72C7F250200F10FA6 /* Push_NotificationApp.swift */; };
+		C01231CA2C7F250200F10FA6 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C01231C92C7F250200F10FA6 /* ContentView.swift */; };
+		C01231CC2C7F250400F10FA6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C01231CB2C7F250400F10FA6 /* Assets.xcassets */; };
+		C01231CF2C7F250400F10FA6 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C01231CE2C7F250400F10FA6 /* Preview Assets.xcassets */; };
+		C01231D92C7F250400F10FA6 /* Push_NotificationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C01231D82C7F250400F10FA6 /* Push_NotificationTests.swift */; };
+		C01231E32C7F250400F10FA6 /* Push_NotificationUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C01231E22C7F250400F10FA6 /* Push_NotificationUITests.swift */; };
+		C01231E52C7F250400F10FA6 /* Push_NotificationUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C01231E42C7F250400F10FA6 /* Push_NotificationUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C01231D52C7F250400F10FA6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C01231BC2C7F250200F10FA6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C01231C32C7F250200F10FA6;
+			remoteInfo = "Push Notification";
+		};
+		C01231DF2C7F250400F10FA6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C01231BC2C7F250200F10FA6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C01231C32C7F250200F10FA6;
+			remoteInfo = "Push Notification";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		C01231C42C7F250200F10FA6 /* Push Notification.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Push Notification.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C01231C72C7F250200F10FA6 /* Push_NotificationApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Push_NotificationApp.swift; sourceTree = "<group>"; };
+		C01231C92C7F250200F10FA6 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		C01231CB2C7F250400F10FA6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C01231CE2C7F250400F10FA6 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		C01231D42C7F250400F10FA6 /* Push NotificationTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Push NotificationTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C01231D82C7F250400F10FA6 /* Push_NotificationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Push_NotificationTests.swift; sourceTree = "<group>"; };
+		C01231DE2C7F250400F10FA6 /* Push NotificationUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Push NotificationUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C01231E22C7F250400F10FA6 /* Push_NotificationUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Push_NotificationUITests.swift; sourceTree = "<group>"; };
+		C01231E42C7F250400F10FA6 /* Push_NotificationUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Push_NotificationUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C01231C12C7F250200F10FA6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C01231D12C7F250400F10FA6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C01231DB2C7F250400F10FA6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C01231BB2C7F250200F10FA6 = {
+			isa = PBXGroup;
+			children = (
+				C01231C62C7F250200F10FA6 /* Push Notification */,
+				C01231D72C7F250400F10FA6 /* Push NotificationTests */,
+				C01231E12C7F250400F10FA6 /* Push NotificationUITests */,
+				C01231C52C7F250200F10FA6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C01231C52C7F250200F10FA6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C01231C42C7F250200F10FA6 /* Push Notification.app */,
+				C01231D42C7F250400F10FA6 /* Push NotificationTests.xctest */,
+				C01231DE2C7F250400F10FA6 /* Push NotificationUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C01231C62C7F250200F10FA6 /* Push Notification */ = {
+			isa = PBXGroup;
+			children = (
+				C01231C72C7F250200F10FA6 /* Push_NotificationApp.swift */,
+				C01231C92C7F250200F10FA6 /* ContentView.swift */,
+				C01231CB2C7F250400F10FA6 /* Assets.xcassets */,
+				C01231CD2C7F250400F10FA6 /* Preview Content */,
+			);
+			path = "Push Notification";
+			sourceTree = "<group>";
+		};
+		C01231CD2C7F250400F10FA6 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				C01231CE2C7F250400F10FA6 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		C01231D72C7F250400F10FA6 /* Push NotificationTests */ = {
+			isa = PBXGroup;
+			children = (
+				C01231D82C7F250400F10FA6 /* Push_NotificationTests.swift */,
+			);
+			path = "Push NotificationTests";
+			sourceTree = "<group>";
+		};
+		C01231E12C7F250400F10FA6 /* Push NotificationUITests */ = {
+			isa = PBXGroup;
+			children = (
+				C01231E22C7F250400F10FA6 /* Push_NotificationUITests.swift */,
+				C01231E42C7F250400F10FA6 /* Push_NotificationUITestsLaunchTests.swift */,
+			);
+			path = "Push NotificationUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C01231C32C7F250200F10FA6 /* Push Notification */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C01231E82C7F250400F10FA6 /* Build configuration list for PBXNativeTarget "Push Notification" */;
+			buildPhases = (
+				C01231C02C7F250200F10FA6 /* Sources */,
+				C01231C12C7F250200F10FA6 /* Frameworks */,
+				C01231C22C7F250200F10FA6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Push Notification";
+			productName = "Push Notification";
+			productReference = C01231C42C7F250200F10FA6 /* Push Notification.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C01231D32C7F250400F10FA6 /* Push NotificationTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C01231EB2C7F250400F10FA6 /* Build configuration list for PBXNativeTarget "Push NotificationTests" */;
+			buildPhases = (
+				C01231D02C7F250400F10FA6 /* Sources */,
+				C01231D12C7F250400F10FA6 /* Frameworks */,
+				C01231D22C7F250400F10FA6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C01231D62C7F250400F10FA6 /* PBXTargetDependency */,
+			);
+			name = "Push NotificationTests";
+			productName = "Push NotificationTests";
+			productReference = C01231D42C7F250400F10FA6 /* Push NotificationTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C01231DD2C7F250400F10FA6 /* Push NotificationUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C01231EE2C7F250400F10FA6 /* Build configuration list for PBXNativeTarget "Push NotificationUITests" */;
+			buildPhases = (
+				C01231DA2C7F250400F10FA6 /* Sources */,
+				C01231DB2C7F250400F10FA6 /* Frameworks */,
+				C01231DC2C7F250400F10FA6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C01231E02C7F250400F10FA6 /* PBXTargetDependency */,
+			);
+			name = "Push NotificationUITests";
+			productName = "Push NotificationUITests";
+			productReference = C01231DE2C7F250400F10FA6 /* Push NotificationUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C01231BC2C7F250200F10FA6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					C01231C32C7F250200F10FA6 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					C01231D32C7F250400F10FA6 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = C01231C32C7F250200F10FA6;
+					};
+					C01231DD2C7F250400F10FA6 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = C01231C32C7F250200F10FA6;
+					};
+				};
+			};
+			buildConfigurationList = C01231BF2C7F250200F10FA6 /* Build configuration list for PBXProject "Push Notification" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C01231BB2C7F250200F10FA6;
+			productRefGroup = C01231C52C7F250200F10FA6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C01231C32C7F250200F10FA6 /* Push Notification */,
+				C01231D32C7F250400F10FA6 /* Push NotificationTests */,
+				C01231DD2C7F250400F10FA6 /* Push NotificationUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C01231C22C7F250200F10FA6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C01231CF2C7F250400F10FA6 /* Preview Assets.xcassets in Resources */,
+				C01231CC2C7F250400F10FA6 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C01231D22C7F250400F10FA6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C01231DC2C7F250400F10FA6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C01231C02C7F250200F10FA6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C01231CA2C7F250200F10FA6 /* ContentView.swift in Sources */,
+				C01231C82C7F250200F10FA6 /* Push_NotificationApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C01231D02C7F250400F10FA6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C01231D92C7F250400F10FA6 /* Push_NotificationTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C01231DA2C7F250400F10FA6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C01231E32C7F250400F10FA6 /* Push_NotificationUITests.swift in Sources */,
+				C01231E52C7F250400F10FA6 /* Push_NotificationUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C01231D62C7F250400F10FA6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C01231C32C7F250200F10FA6 /* Push Notification */;
+			targetProxy = C01231D52C7F250400F10FA6 /* PBXContainerItemProxy */;
+		};
+		C01231E02C7F250400F10FA6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C01231C32C7F250200F10FA6 /* Push Notification */;
+			targetProxy = C01231DF2C7F250400F10FA6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		C01231E62C7F250400F10FA6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C01231E72C7F250400F10FA6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C01231E92C7F250400F10FA6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Push Notification/Preview Content\"";
+				DEVELOPMENT_TEAM = AX3TX7DP82;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Siddhartha-Acharya.Push-Notification";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C01231EA2C7F250400F10FA6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Push Notification/Preview Content\"";
+				DEVELOPMENT_TEAM = AX3TX7DP82;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Siddhartha-Acharya.Push-Notification";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C01231EC2C7F250400F10FA6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = AX3TX7DP82;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Siddhartha-Acharya.Push-NotificationTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Push Notification.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Push Notification";
+			};
+			name = Debug;
+		};
+		C01231ED2C7F250400F10FA6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = AX3TX7DP82;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Siddhartha-Acharya.Push-NotificationTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Push Notification.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Push Notification";
+			};
+			name = Release;
+		};
+		C01231EF2C7F250400F10FA6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = AX3TX7DP82;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Siddhartha-Acharya.Push-NotificationUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Push Notification";
+			};
+			name = Debug;
+		};
+		C01231F02C7F250400F10FA6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = AX3TX7DP82;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Siddhartha-Acharya.Push-NotificationUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Push Notification";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C01231BF2C7F250200F10FA6 /* Build configuration list for PBXProject "Push Notification" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C01231E62C7F250400F10FA6 /* Debug */,
+				C01231E72C7F250400F10FA6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C01231E82C7F250400F10FA6 /* Build configuration list for PBXNativeTarget "Push Notification" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C01231E92C7F250400F10FA6 /* Debug */,
+				C01231EA2C7F250400F10FA6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C01231EB2C7F250400F10FA6 /* Build configuration list for PBXNativeTarget "Push NotificationTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C01231EC2C7F250400F10FA6 /* Debug */,
+				C01231ED2C7F250400F10FA6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C01231EE2C7F250400F10FA6 /* Build configuration list for PBXNativeTarget "Push NotificationUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C01231EF2C7F250400F10FA6 /* Debug */,
+				C01231F02C7F250400F10FA6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C01231BC2C7F250200F10FA6 /* Project object */;
+}
